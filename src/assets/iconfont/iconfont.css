@@ -1,0 +1,148 @@
+@font-face {
+  font-family: "iconfont"; /* Project id 4429554 */
+  src: url('iconfont.woff2?t=1709691991968') format('woff2'),
+       url('iconfont.woff?t=1709691991968') format('woff'),
+       url('iconfont.ttf?t=1709691991968') format('truetype'),
+       url('iconfont.svg?t=1709691991968#iconfont') format('svg');
+}
+
+.iconfont {
+  font-family: "iconfont" !important;
+  font-size: 16px;
+  font-style: normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon_setting:before {
+  content: "\e67a";
+}
+
+.icon_shpare:before {
+  content: "\e67c";
+}
+
+.a-icon_controlsystem:before {
+  content: "\e67d";
+}
+
+.a-icon_playbackdevice:before {
+  content: "\e682";
+}
+
+.a-icon_powersystem:before {
+  content: "\e683";
+}
+
+.icon_building:before {
+  content: "\e684";
+}
+
+.icon_triangle:before {
+  content: "\e67e";
+}
+
+.icon_group:before {
+  content: "\e67f";
+}
+
+.icon_position:before {
+  content: "\e680";
+}
+
+.icon_news:before {
+  content: "\e681";
+}
+
+.a-icon_newlybuilt:before {
+  content: "\e685";
+}
+
+.icon_add:before {
+  content: "\e686";
+}
+
+.a-icon_displaysystem:before {
+  content: "\e687";
+}
+
+.icon_delete:before {
+  content: "\e677";
+}
+
+.icon_tips:before {
+  content: "\e678";
+}
+
+.icon_time:before {
+  content: "\e679";
+}
+
+.icon_edit:before {
+  content: "\e67b";
+}
+
+.icon_sousuobeipin:before {
+  content: "\e673";
+}
+
+.icon_yonghu:before {
+  content: "\e674";
+}
+
+.a-icon_OM:before {
+  content: "\e675";
+}
+
+.icon_config:before {
+  content: "\e676";
+}
+
+.icon_yulanliebiao:before {
+  content: "\e66b";
+}
+
+.icon_zhuanfa:before {
+  content: "\e66c";
+}
+
+.icon_shuaxin:before {
+  content: "\e66d";
+}
+
+.icon_tianqi:before {
+  content: "\e66e";
+}
+
+.icon_baocun:before {
+  content: "\e66f";
+}
+
+.icon_Tools:before {
+  content: "\e670";
+}
+
+.icon_jinggao:before {
+  content: "\e671";
+}
+
+.icon_guanbi:before {
+  content: "\e672";
+}
+
+.HDMIduankou:before {
+  content: "\e667";
+}
+
+.DVI:before {
+  content: "\e669";
+}
+
+.yinpinjiekou:before {
+  content: "\e66a";
+}
+
+.wangkou2:before {
+  content: "\e668";
+}
+
